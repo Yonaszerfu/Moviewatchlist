@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Moviewatchlist</string>
+    <string name="rating_format">Rating: %1$.1f</string>
+    <string name="category_format">Category: %1$s</string>
+    <string name="add_movie">Add Movie</string>
+    <string name="shuffle_poster">Shuffle Poster</string>
+
+    <!-- Admin Login -->
+    <string name="admin_login_title">Admin Portal</string>
+    <string name="admin_subtitle">Access restricted to authorized staff</string>
+    <string name="password_hint">Admin Password</string>
+    <string name="login_button">Authenticate</string>
+    <string name="return_to_user">Return to User View</string>
+    <string name="admin_icon_desc">Admin Login Icon</string>
+
+    <!-- Role Selection -->
+    <string name="choose_role_title">Choose Your Role</string>
+    <string name="role_user">User</string>
+    <string name="role_admin">Admin</string>
+
+    <!-- Add Movie -->
+    <string name="movie_title_hint">Title</string>
+    <string name="movie_description_hint">Description</string>
+    <string name="movie_rating_hint">Rating (e.g. 8.5)</string>
+    <string name="save_movie">Save Movie</string>
+    <string name="delete_movie">Delete Movie</string>
+    <string name="poster_preview_desc">Poster Preview</string>
+
+    <!-- Categories -->
+    <string name="category_adventure">Adventure</string>
+    <string name="category_action">Action</string>
+    <string name="category_comedy">Comedy</string>
+    <string name="category_amharic">Amharic Movies</string>
+
+    <!-- Dialogs -->
+    <string name="about_developer_title">About Developer</string>
+    <string name="about_developer_message">I am Yonas Zerfu, an IT student at DDU. I am passionate about Android development and I built this app to improve my skills.\n\nMovie Watchlist App\nVersion 1.0</string>
+
+    <!-- Contact Us -->
+    <string name="contact_us_title">Contact Us</string>
+    <string name="contact_us_header">We\'d love to hear from you!</string>
+    <string name="email_label">Email</string>
+    <string name="phone_label">Phone</string>
+    <string name="website_label">Website</string>
+    <string name="send_message_title">Send us a Message</string>
+    <string name="name_hint">Name</string>
+    <string name="subject_hint">Subject</string>
+    <string name="message_hint">Message</string>
+    <string name="send_button">Send Message</string>
+    <string name="email_icon_desc">Email Icon</string>
+    <string name="phone_icon_desc">Phone Icon</string>
+    <string name="website_icon_desc">Website Icon</string>
+    <string name="facebook_desc">Facebook</string>
+    <string name="twitter_desc">Twitter</string>
+    <string name="instagram_desc">Instagram</string>
+</resources>
