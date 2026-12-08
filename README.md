@@ -6,12 +6,6 @@ An Android app that helps users discover movies and series and keep a personal l
 ![Language](https://img.shields.io/badge/Language-Java-ED8B00?logo=openjdk&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-Room%20(SQLite)-blue)
 
-## 📱 Screenshots
-
-| Home | Movie Details | Favorites |
-|------|---------------|-----------|
-| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Favorites](screenshots/favorites.png) |
-
 ## ✨ Features
 
 - **Browse by category:** Animated, Comedy and more, shown in a clean streaming-style layout
