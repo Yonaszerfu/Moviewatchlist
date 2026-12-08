@@ -73,7 +73,3 @@ Full Stack Developer and UI/UX Designer, Dire Dawa, Ethiopia
 
 - 🌐 Portfolio: [yonaszerfu.pro.et](https://yonaszerfu.pro.et)
 - 💻 GitHub: [@Yonaszerfu](https://github.com/Yonaszerfu)
-
-## 📄 License
-
-This project is for learning and portfolio purposes.
